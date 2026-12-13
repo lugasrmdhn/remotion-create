@@ -7,6 +7,13 @@ version: 4.0.548
 These are instructions for making a new Remotion project and composition.  
 If this is not the next task, see Remotion Best Practices (`remotion-best-practices` skill)
 
+## House adaptation — how lugas works
+
+- Scaffold and build under ~/workspace only — never /tmp (512 MB tmpfs).
+- Studio is a preview aid, not a gate: this VM is headless, so if Studio cannot be opened, do not stall — verify with rendered stills (`npx remotion still`) and contact sheets instead, and keep building.
+- Execute first: a request from lugas to make a video means scaffold → build → render → verify, without confirmation stops. One render at a time.
+- Done means the final rendered file was verified (frames + audio), and the report to lugas is brief, in Indonesian, with the file path.
+
 ## Scaffold a project
 
 If a project already exists, skip this.
